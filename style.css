@@ -1,0 +1,56 @@
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 35px 0;
+  font-family: 'times new roman', sans-serif;
+}
+
+.time {
+  width: 70px;
+  height: 70px;
+  border: 3px solid #5cb85c;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: #5cb85c;
+}
+
+.time span {
+  font-size: 0.75rem;
+  color: #444;
+}
+
+
+#countdown {
+  text-align: center;
+  margin-top: 30px;
+}
+
+
+@media screen and (max-width: 600px) {
+  .countdown {
+    gap: 10px;
+  }
+
+  .time {
+    width: 60px;
+    height: 60px;
+    font-size: 1rem;
+  }
+
+  .time span {
+    font-size: 0.7rem;
+  }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
